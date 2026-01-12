@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let choice = prompt(
+            "Please tell us which menu you are looking for" +
+            "1. One room, one washroom, one kitchen (for 1 day)" +
+            "2. One room, one washroom, one kitchen (for 12 hours)" +
+            "3. One room, one washroom, one kitchen (for 3 days)"
+        );
+
+        switch (choice) {
+            case "1":
+                document.write("We have booked your room for 1 day. Before coming, please let us know! Contact No: 12344566");
+                break;
+
+            case "2":
+                document.write("We have booked your room for 12 hours. Before coming, please let us know! Contact No: 12344566");
+                break;
+
+            case "3":
+                document.write("We have booked your room for 3 days. Before coming, please let us know! Contact No: 12344566");
+                break;
+
+            default:
+                document.write("We don't have this type of service. You may have entered the wrong number.");
+        }
+    </script>
+</body>
+
+</html>
